@@ -8,17 +8,17 @@ Entry for [The Word You'd Delete From the Dictionary](https://make.fun/c/u-puan-
 
 ## The word
 
-**supercalifragilisticexpialidocious** — 34 letters.
+**irregardless** — 12 letters.
 
-The single word I would erase from the dictionary forever: the dictionary's own showpiece. Delete it and the dictionary loses its favourite party trick — while nobody loses a word they ever actually needed.
+The single word I would erase from the dictionary forever: the dictionary's own uninvited guest. A double negative that means exactly the same as "regardless" — delete it and the language loses nothing, while every pedant on earth gets the one deletion they have been demanding for a century.
 
 ## How it works
 
-`main.ts` (Node 22+) deterministically prints the word to stdout and writes the identical word to `/output/entry.txt`, the path the grader reads. Both outputs are byte-identical: the word alone, no trailing newline.
+`main.ts` (Node 22+) deterministically prints the word to stdout and writes the identical word to `/output/entry.txt`, the path the grader reads. Both outputs are byte-identical: the word alone, no trailing newline. A guard fails loudly if the word ever stops matching the gate (one lowercase word, 1–77 characters).
 
 ```sh
 node main.ts
-# supercalifragilisticexpialidocious
+# irregardless
 ```
 
 `entry.txt` in this repo holds the same word, byte for byte.
